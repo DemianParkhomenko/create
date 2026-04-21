@@ -24,7 +24,7 @@
 		"build": "tsc"
 	},
 	"dependencies": {
-		"diff": "^7.0.0",
+		"diff": "^8.0.3",
 		"octokit": "^4.1.0",
 		"without-undefined-properties": "^0.1.1"
 	},
